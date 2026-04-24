@@ -1,0 +1,7 @@
+venv/
+*.AppImage
+*.mp4
+KaraokeStudio.AppDir/
+build/
+__pycache__/
+*.save
